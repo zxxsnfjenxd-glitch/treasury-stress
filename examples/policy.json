@@ -1,0 +1,1 @@
+{"max_chain_pct":60,"max_custodial_pct":30,"max_custody_pct":50,"max_issuer_pct":40,"min_runway_months":12,"min_stable_pct":50,"monthly_burn_usd":50000,"scenarios":[{"freeze_issuer":"Circle","name":"circle_freeze_plus_crash","volatile_haircut_pct":50}]}

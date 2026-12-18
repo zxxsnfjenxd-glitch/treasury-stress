@@ -1,0 +1,5 @@
+label,asset,issuer,chain,custody,custody_type,amount_usd
+ops-safe,USDC,Circle,base,ops multisig,self,420000
+ops-safe,USDT,Tether,ethereum,ops multisig,self,180000
+reserve,ETH,,ethereum,reserve multisig,self,300000
+exchange-float,USDC,Circle,ethereum,Coinbase exchange,custodial,100000
